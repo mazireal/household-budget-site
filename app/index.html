@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — Household Budget</title>
+<meta name="description" content="HearthLedger keeps a household budget in one calm place: income, spending, monthly budgets, bills, savings goals and trends.">
+<meta name="theme-color" content="#0b4f4a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="HearthLedger home">
+    <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+    <span class="brand-text"><strong>HearthLedger</strong><small>household budget</small></span>
+  </a>
+  <nav class="mainnav" aria-label="Main">
+    <a href="#/" data-nav="overview">Overview</a>
+    <a href="#/budget" data-nav="budget">Budget</a>
+    <a href="#/bills" data-nav="bills">Bills &amp; Goals</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/insights" data-nav="insights">Insights</a>
+  </nav>
+  <div class="monthpick">
+    <label for="monthSelect">Month</label>
+    <select id="monthSelect" aria-label="Choose month"></select>
+  </div>
+</header>
+<main id="app" class="page" aria-live="polite"></main>
+<footer class="foot">
+  <p>HearthLedger runs entirely in your browser. Your entries stay on this device — nothing is uploaded.</p>
+  <button id="resetDemo" class="ghost-btn" type="button">Reset demo data</button>
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
